@@ -16,7 +16,7 @@ Open the link and download the mod `.zip` under **Assets**.
 
 ### Why is it on GitHub?
 
-This mod started on [Nexus Mods](https://www.nexusmods.com/007firstlight/mods/250). I had to move new versions to GitHub, because the automatic virus check on Nexus put v1.4.0 in quarantine. The Nexus page still has the older v1.2.0.
+This mod was first released on [Nexus Mods](https://www.nexusmods.com/007firstlight/mods/250). New versions are now on GitHub. This is because the automatic virus scan on Nexus put v1.4.0 in quarantine. It is a false positive: none of the files contain a virus. The Nexus page still has the older v1.2.0.
 
 ## Installation
 
