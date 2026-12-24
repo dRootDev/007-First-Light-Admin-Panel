@@ -6,7 +6,7 @@ A clean admin menu for **007 First Light**, for mouse and controller. Singleplay
 
 Cheats, ESP, a companion who fights for you, outfits, weapons and teleporting, all from one in-game panel.
 
-**Version:** 1.4.0 | **Tested on:** game version 1.4.1.0 (Steam) | **No game files changed**
+**Version:** 1.4.1 | **Tested on:** game version 1.4.1.0 (Steam) | **No game files changed**
 
 ## Download
 
