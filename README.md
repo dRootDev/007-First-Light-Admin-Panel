@@ -14,6 +14,10 @@ Open the link and download the mod `.zip` under **Assets**.
 
 > The "Source code" files under Assets are made by GitHub and do not contain the mod. This repository only has the finished mod files, not the source code.
 
+### Why is it on GitHub?
+
+This mod started on [Nexus Mods](https://www.nexusmods.com/007firstlight/mods/250). I had to move new versions to GitHub, because the automatic virus check on Nexus put v1.4.0 in quarantine. The Nexus page still has the older v1.2.0.
+
 ## Installation
 
 1. Close the game.
@@ -78,7 +82,7 @@ If the file was removed and you want to use the mod:
 1. Open **Windows Security > Virus & threat protection > Protection history**.
 2. Find the entry for `adminpanel.dll` and choose **Actions > Restore**.
 
-Only download the mod from this page or from its Nexus Mods page.
+Only download the mod from this page or from its [Nexus Mods page](https://www.nexusmods.com/007firstlight/mods/250).
 
 ## Troubleshooting
 
