@@ -8,8 +8,9 @@ Cheats, ESP, a companion who fights for you, outfits, weapons and teleporting, a
 
 ## Download
 
-1. Open **Releases** on the right side of this page.
-2. Download the newest mod `.zip` under **Assets**.
+### [Download Admin Panel v1.4.0](https://github.com/dRootDev/007-First-Light-Admin-Panel/releases/tag/v1.4.0)
+
+Open the link and download the mod `.zip` under **Assets**.
 
 > The "Source code" files under Assets are made by GitHub and do not contain the mod. This repository only has the finished mod files, not the source code.
 
@@ -105,5 +106,3 @@ Close the game. Delete `version.dll` from `Retail`, and these from `Retail\scrip
 - [Dear ImGui](https://github.com/ocornut/imgui) by Omar Cornut (MIT)
 - [MinHook](https://github.com/TsudaKageyu/minhook) by Tsuda Kageyu (BSD 2-Clause)
 - Inter font by Rasmus Andersson, and Font Awesome 6 Free icons (SIL OFL 1.1)
-
-This is an unofficial fan-made mod. It is not made or approved by the makers or owners of 007 First Light. The game, its characters and its images belong to their owners.
