@@ -10,7 +10,7 @@ Cheats, ESP, a companion who fights for you, outfits, weapons and teleporting, a
 
 ## Download
 
-### [Download Admin Panel v1.4.0](https://github.com/dRootDev/007-First-Light-Admin-Panel/releases/tag/v1.4.0)
+### [Download Admin Panel v1.4.1](https://github.com/dRootDev/007-First-Light-Admin-Panel/releases/tag/v1.4.1)
 
 Open the link and download the mod `.zip` under **Assets**.
 
